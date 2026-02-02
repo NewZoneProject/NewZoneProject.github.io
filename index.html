@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewZone</title>
+
+    <!-- Base styles -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/buttons.css">
+    <link rel="stylesheet" href="./assets/css/modal.css">
+    <link rel="stylesheet" href="./assets/css/loader.css">
+</head>
+
+<body>
+
+<header>
+    <h1>NewZone</h1>
+    <p class="subtitle">Autonomous Personal Cluster</p>
+</header>
+
+<main>
+
+    <!-- Seed Center -->
+    <section id="seed-section">
+        <h2>Seed Center</h2>
+
+        <button id="generate-seed" class="nz-btn">Generate Seed</button>
+        <button id="import-seed" class="nz-btn nz-btn-secondary">Import Seed</button>
+        <button id="show-seed-qr" class="nz-btn">Show QR</button>
+        <button id="scan-seed-qr" class="nz-btn nz-btn-secondary">Scan QR</button>
+
+        <pre id="seed-output"></pre>
+    </section>
+
+    <!-- Backend Discovery -->
+    <section id="discovery-section">
+        <h2>Backend Discovery</h2>
+
+        <button id="scan-backend" class="nz-btn">Scan Localhost</button>
+        <div id="services-list"></div>
+    </section>
+
+    <!-- Test Console -->
+    <section id="console-section">
+        <h2>Test Console</h2>
+
+        <select id="service-select"></select>
+        <input id="endpoint-input" placeholder="/health">
+        <button id="send-request" class="nz-btn">Send</button>
+
+        <pre id="console-output"></pre>
+    </section>
+
+</main>
+
+<!-- JS modules -->
+<script src="./assets/js/ui.js"></script>
+<script src="./assets/js/secureStorage.js"></script>
+<script src="./assets/js/qrcodeGenerator.js"></script>
+<script src="./assets/js/qrcodeScanner.js"></script>
+
+<script src="./assets/js/app.js"></script>
+<script src="./assets/js/seed.js"></script>
+<script src="./assets/js/discovery.js"></script>
+<script src="./assets/js/services.js"></script>
+
+</body>
+</html>

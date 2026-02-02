@@ -1,0 +1,57 @@
+/* Toasts */
+.nz-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%) translateY(20px);
+    background: #333;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    z-index: 9999;
+}
+
+.nz-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.nz-info { background: #0078ff; }
+.nz-error { background: #d9534f; }
+.nz-success { background: #28a745; }
+
+/* Modal */
+.nz-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9998;
+}
+
+.nz-modal-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 360px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.nz-modal-body {
+    margin: 10px 0 20px;
+}
+
+.nz-modal-close {
+    padding: 8px 14px;
+    background: #0078ff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
